@@ -1,0 +1,159 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project>
+    <advantages>
+        <advantage id="1">
+            <icon>../images/motor.png</icon>
+            <heading>МОЩЬ</heading>
+            <depiction>Только современные авто с АКПП и МКПП</depiction>
+        </advantage>
+        <advantage id="2">
+            <icon>../images/wheel.png</icon>
+            <heading>ДРАЙВ</heading>
+            <depiction>Обучение на закрытых площадках, где пахнет резиной</depiction>
+        </advantage>
+        <advantage id="3">
+            <icon>../images/team.png</icon>
+            <heading>КОМАНДА</heading>
+            <depiction>Опытные инструкторы, которые станут тебе близкими друзьями</depiction>
+        </advantage>
+    </advantages>
+    <cars>
+        <car>
+            <anchor>charger</anchor>
+            <brand id="1"><![CDATA[Dodge charger <span>1970</span>]]></brand>
+            <phrase>Американская классика. Мускул-кар без компромиссов.</phrase>
+            <power>425</power>
+            <rpm>5600</rpm>
+            <volume>7.0</volume>
+            <time>6.4</time>
+            <general>../images/dodge-front.png</general>
+            <motor>../images/dodge-motor.png</motor>
+            <front>../images/dodfe-front-right.png</front>
+            <back>../images/dodge-back.png</back>
+            <full>../images/dodge-image.png</full>
+            <xmlcolor>#D32F2F</xmlcolor>
+        </car>
+        <car id="2">
+            <anchor>skyline</anchor>
+            <brand><![CDATA[nissan skyline <span>r34</span>]]></brand>
+            <phrase>Японская легенда. Технологии, обогнавшие время.</phrase>
+            <power>280</power>
+            <rpm>6800</rpm>
+            <volume>2.6</volume>
+            <time>4.9</time>
+            <general>../images/skyline-general.png</general>
+            <motor>../images/skyline-motor.png</motor>
+            <front>../images/skyline-front.png</front>
+            <back>../images/skyline-back.png</back>
+            <full>../images/skyline-image.png</full>
+            <xmlcolor>#083FAE</xmlcolor>
+        </car>
+        <car id="3">
+            <anchor>veilside</anchor>
+            <brand><![CDATA[Mazda RX-7 VeilSide <span>1997</span>]]></brand>
+            <phrase>Король дрифта. Шедевр японского тюнинга.</phrase>
+            <power>280</power>
+            <rpm>6500</rpm>
+            <volume>1.3</volume>
+            <time>5.0</time>
+            <general>../images/mazda-general.png</general>
+            <motor>../images/mazda-motor.png</motor>
+            <front>../images/mazda-front.png</front>
+            <back>../images/mazda-back.png</back>
+            <full>../images/mazda-image.png</full>
+            <xmlcolor>#FF4D00</xmlcolor>
+        </car>
+        <car id="4">
+            <anchor>challenger</anchor>
+            <brand><![CDATA[Dodge  Challenger<br><span>SRT-8</span>]]></brand>
+            <phrase>Современная классика. V8, который слышно за милю.</phrase>
+            <power>470</power>
+            <rpm>6000</rpm>
+            <volume>6.4</volume>
+            <time>4.8</time>
+            <general>../images/chal-general.png</general>
+            <motor>../images/chal-motor.png</motor>
+            <front>../images/chal-front.png</front>
+            <back>../images/chal-back.png</back>
+            <full>../images/chal-image.png</full>
+            <xmlcolor>#ADB1B2</xmlcolor>
+        </car>
+    </cars>
+    <tarifs>
+        <tarif id="1">
+            <name>НОВИЧОК</name>
+            <level>START</level>
+            <firstadv>10 занятий</firstadv>
+            <secondadv>Теория ПДД</secondadv>
+            <thirdadv>Внутренний экзамен</thirdadv>
+            <price>980</price>
+            <state>novice</state>
+        </tarif>
+        <tarif id="2">
+            <name>УЛИЧНЫЙ ГОНЩИК</name>
+            <level>PRO</level>
+            <firstadv>20 занятий</firstadv>
+            <secondadv>Ночные уроки</secondadv>
+            <thirdadv>Экстрим вождение</thirdadv>
+            <price>1590</price>
+            <state>pro</state>
+        </tarif>
+        <tarif id="3">
+            <name>ФОРСАЖ</name>
+            <level>VIP</level>
+            <firstadv>30 занятий</firstadv>
+            <secondadv>Индивидуально</secondadv>
+            <thirdadv>Подарки</thirdadv>
+            <price>2760</price>
+            <state>vip</state>
+        </tarif>
+    </tarifs>
+    <compound>
+        <included id="1">
+            <img>../images/license.png</img>
+            <title>ЛИЦЕНЗИЯ</title>
+            <description>Официальная автошкола с государственной лицензией</description>
+        </included>
+        <included id="2">
+            <img>../images/document.png</img>
+            <title>ПОМОЩЬ В ГИБДД</title>
+            <description>Полное сопровождение при подаче документов</description>
+        </included>
+        <included id="3">
+            <img>../images/books.png</img>
+            <title>МАТЕРИАЛЫ</title>
+            <description>Учебные пособия и доступ к онлайн-тестам</description>
+        </included>
+        <included id="4">
+            <img>../images/clock.png</img>
+            <title>ПОДДЕРЖКА</title>
+            <description>Консультации инструкторов 24/7</description>
+        </included>
+    </compound>
+    <instructors>
+        <instructor id="1">
+            <picture>../images/statham.png</picture>
+            <headline>декард шоу</headline>
+            <experience>15</experience>
+            <machine>Aston Martin DB9</machine>
+            <specification>Бывший спецагент. Научит выходить из любых ситуаций на дороге. Жестко, но эффективно. Слабакам не место.</specification>
+            <status>decard</status>
+        </instructor>
+        <instructor id="2">
+            <picture>../images/dominik.png</picture>
+            <headline>доминик</headline>
+            <experience>12</experience>
+            <machine>Dodge Charger</machine>
+            <specification>Учит чувствовать машину как часть себя. Мастер спорта по автомобильному спорту. За рулем с 16 лет.</specification>
+            <status>dominic</status>
+        </instructor>
+        <instructor id="3">
+            <picture>../images/rock.png</picture>
+            <headline>люк хоббс</headline>
+            <experience>12</experience>
+            <machine>Gurkha LAPV</machine>
+            <specification>Бывший маршал США. Учит водить и чувствовать ответственность. С ним ты будешь в безопасности.</specification>
+            <status>hobbs</status>
+        </instructor>
+    </instructors>
+</project>

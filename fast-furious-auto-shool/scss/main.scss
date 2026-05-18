@@ -1,0 +1,417 @@
+@import 'footer';
+@import 'head';
+@import 'home';
+@import 'model';
+@import 'tarif';
+@import 'team';
+
+@import url('https://fonts.googleapis.com/css2?family=Open+Sans:ital,wght@0,300..800;1,300..800&family=PT+Sans:ital,wght@0,400;0,700;1,400;1,700&family=Russo+One&display=swap');
+
+@font-face {
+    font-family: 'Russo One';
+    src: url('RussoOne-Regular.woff2') format('woff2'),
+        url('RussoOne-Regular.woff') format('woff');
+    font-weight: normal;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Open Sans';
+    src: url('OpenSans-Regular.woff2') format('woff2'),
+        url('OpenSans-Regular.woff') format('woff');
+    font-weight: normal;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'PT Sans';
+    src: url('PTSans-Regular.woff2') format('woff2'),
+        url('PTSans-Regular.woff') format('woff');
+    font-weight: normal;
+    font-style: normal;
+    font-display: swap;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    margin: 0;
+    min-height: 100vh;
+    background: #e4e8ed;
+    position: relative;
+    overflow-x: hidden;
+}
+
+body::before {
+    content: "";
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 50%;
+    height: 100%;
+    background: repeating-linear-gradient(
+        65deg,
+        #d6dce4 0px,
+        #d6dce4 40px,
+        #dee3ea 40px,
+        #dee3ea 48px,
+        #e4e8ed 48px,
+        #e4e8ed 88px,
+        #dadfe7 88px,
+        #dadfe7 96px,
+        #eef1f4 96px,
+        #eef1f4 120px
+    );
+    box-shadow: inset -5px 0 15px rgba(0,0,0,0.04);
+    z-index: -1;
+}
+
+body::after {
+    content: "";
+    position: fixed;
+    top: 0;
+    right: 0;
+    width: 50%;
+    height: 100%;
+    background: repeating-linear-gradient(
+        -65deg,
+        #d6dce4 0px,
+        #d6dce4 40px,
+        #dee3ea 40px,
+        #dee3ea 48px,
+        #e4e8ed 48px,
+        #e4e8ed 88px,
+        #dadfe7 88px,
+        #dadfe7 96px,
+        #eef1f4 96px,
+        #eef1f4 120px
+    );
+    box-shadow: inset 5px 0 15px rgba(0,0,0,0.04);
+    z-index: -1;
+}
+
+.parallax {
+    box-shadow: inset 0 10px 40px -10px #000, 
+    inset 0 -10px 40px -10px #000;
+} 
+
+.modal-back {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    justify-content: center;
+    align-items: center;
+    z-index: 1;
+    display: none;
+    background-color: #0000004d; 
+    backdrop-filter: blur(10px); 
+    -webkit-backdrop-filter: blur(10px); 
+    .modal-window {
+        box-shadow: 10px 10px 40px #00000083;
+        width: 576px;
+        background: #fff;
+        margin: auto;
+        border-radius: 16px;
+        .modal-head {
+            background-image: url('../images/modal-head.png');
+            height: 200px;
+            width: 100%;
+            background-size: auto;
+            background-repeat: no-repeat;
+            background-position: center;
+            display: flex;
+            align-items: center;
+            margin-bottom: 20px;
+            border-top-right-radius: 16px;
+            border-top-left-radius: 16px;
+            position: relative;
+            button {
+                position: absolute;
+                background: none;
+                box-shadow: none;
+                padding: 0;
+                font-weight: bolder;
+                font-size: 36px;
+                color: #fff;
+                top: -50px;
+                right: 20px;
+                cursor: pointer;
+            }
+            button:hover {
+                background: none;
+                box-shadow: none;
+                color: #dc2626;
+            }
+            div {
+                text-align: center;
+                margin: auto;
+               h2 {
+                font-family: 'Russo One', sans-serif;
+                font-size: 30px;
+                font-weight: 400;
+                letter-spacing: 2%;
+                text-shadow: 4px 4px 0 rgba(255, 102, 0, 0.25);
+                -webkit-text-stroke: 1px black;
+                color: #fff;
+                text-transform: uppercase;
+                }
+                p {
+                    font-family: 'PT Sans', sans-serif;
+                    font-style: italic;
+                    line-height: 33px;
+                    color: #E0E0E0;
+                    font-size: 18px;
+                    letter-spacing: 0%;
+                } 
+            }
+        }  
+        .modal-content {
+            padding: 0 20px 20px 20px;
+            .success {
+                display: none;
+                font-family: "PT Sans", sans-serif;
+                color: green;
+                text-align: center;
+                margin-bottom: 20px;
+            }
+            .form-group {
+                margin-bottom: 20px;
+                label {
+                    font-family: 'PT Sans', sans-serif;
+                    display: block;
+                    font-weight: 600;
+                    font-size: 14px;
+                    color: #1A1A1A;
+                    margin-bottom: 6px;
+                    width: 200px;
+                    margin-left: 5%;
+                }
+                input, select, textarea {
+                    width: 90%;
+                    padding: 14px 16px;
+                    font-family: 'PT Sans', sans-serif;
+                    font-size: 15px;
+                    border: 1.5px solid #E2E8F0;
+                    border-radius: 16px;
+                    transition: all 0.2s ease;
+                    background: #F9FAFB;
+                    display: flex;
+                    margin: auto;
+                    font-family: 'PT Sans', sans-serif;
+                }   
+                option {
+                    font-family: 'PT Sans', sans-serif;
+                }
+                select {
+                    width: 97%;
+                    color: #FF4D00;
+                }
+                input:focus, select:focus, textarea:focus {
+                    outline: none;
+                    border-color: #FF4D00;
+                    background: #FFFFFF;
+                    box-shadow: 0 0 0 3px rgba(255, 77, 0, 0.1);
+                }
+                select {
+                    -webkit-appearance: none;
+                    background-image: url("data:image/svg+xml;charset=UTF-8,%3csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23FF4D00' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3e%3cpolyline points='6 9 12 15 18 9'%3e%3c/polyline%3e%3c/svg%3e");
+                    background-repeat: no-repeat;
+                    background-position: right 16px center;
+                    background-size: 18px;
+                }
+            }
+        }
+        button {
+            background: #dc2626;
+            color: white;
+            border: none;
+            font-family: 'PT Sans', sans-serif;
+            font-size: 18px;
+            font-weight: bolder;
+            letter-spacing: 1px;
+            border-radius: 16px;
+            text-transform: uppercase;
+            display: flex;
+            margin: auto;
+            margin-top: 50px;
+            padding: 2% 25%;
+            transition: all 0.2s;
+            cursor: pointer;
+            box-shadow: 0 0 8px rgba(220, 20, 60, 0.6),
+            0 0 20px rgba(200, 0, 40, 0.4),    
+            0 0 35px rgba(180, 0, 30, 0.3);
+        }
+        button:hover {
+            background: #ff8c00;
+            box-shadow: 0 0 15px rgba(255, 120, 0, 0.8),
+                0 0 35px rgba(255, 80, 0, 0.6),
+                0 0 55px rgba(255, 50, 0, 0.4);
+        }
+    }
+}
+
+@media (max-width: 1023px) {
+    .modal-back .modal-window {
+        width: 500px;
+        
+        .modal-head {
+            height: 180px;
+            background-size: cover;
+            
+            div {
+                h2 {
+                    font-size: 26px;
+                }
+                
+                p {
+                    font-size: 16px;
+                    line-height: 28px;
+                }
+            }
+            
+            button {
+                font-size: 32px;
+                top: -45px;
+                right: 15px;
+            }
+        }
+        
+        .modal-content {
+            padding: 0 18px 18px 18px;
+            
+            .form-group {
+                label {
+                    width: auto;
+                    margin-left: 0;
+                }
+                
+                input, select, textarea {
+                    width: 95%;
+                    padding: 12px 14px;
+                    font-size: 14px;
+                }
+                
+                select {
+                    width: 100%;
+                }
+            }
+        }
+        
+        button[type="submit"] {
+            font-size: 17px;
+            padding: 12px 20%;
+        }
+    }
+}
+
+@media (max-width: 767px) {
+    .modal-back .modal-window {
+        width: 95%;
+        max-width: 400px;
+        margin: 20px auto;
+        
+        .modal-head {
+            height: 140px;
+            background-size: cover;
+            background-position: center;
+            
+            div {
+                h2 {
+                    font-size: 20px;
+                    -webkit-text-stroke: 0.5px black;
+                }
+                
+                p {
+                    font-size: 13px;
+                    line-height: 20px;
+                }
+            }
+            
+            button {
+                font-size: 28px;
+                top: -35px;
+                right: 12px;
+            }
+        }
+        
+        .modal-content {
+            padding: 0 15px 15px 15px;
+            
+            .form-group {
+                margin-bottom: 15px;
+                
+                label {
+                    font-size: 13px;
+                    margin-bottom: 4px;
+                }
+                
+                input, select, textarea {
+                    padding: 10px 12px;
+                    font-size: 13px;
+                    border-radius: 12px;
+                }
+                
+                select {
+                    background-position: right 12px center;
+                    background-size: 16px;
+                }
+            }
+        }
+        
+        button[type="submit"] {
+            font-size: 15px;
+            padding: 10px 15%;
+            margin-top: 30px;
+            border-radius: 12px;
+        }
+    }
+}
+
+@media (max-width: 480px) {
+    .modal-back .modal-window {
+        max-width: 95%;
+        
+        .modal-head {
+            height: 120px;
+            
+            div {
+                h2 {
+                    font-size: 18px;
+                }
+                
+                p {
+                    font-size: 11px;
+                    line-height: 18px;
+                }
+            }
+            
+            button {
+                font-size: 24px;
+                top: -30px;
+                right: 10px;
+            }
+        }
+        
+        .modal-content {
+            .form-group {
+                input, select, textarea {
+                    padding: 8px 10px;
+                    font-size: 12px;
+                }
+            }
+        }
+        
+        button[type="submit"] {
+            font-size: 14px;
+            padding: 8px 12%;
+        }
+    }
+}
+
